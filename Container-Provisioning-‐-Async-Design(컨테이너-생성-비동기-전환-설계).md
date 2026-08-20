@@ -7,7 +7,7 @@
 
 - 외부 호출(SSH)과 DB 트랜잭션을 원자적으로 묶을 수 없음 (#26에서 이미 확인)
 - 사용자가 Docker 생성이 끝날 때까지 응답을 기다려야 함 (SSH라 느림)
-<img width="2720" height="2480" alt="container_async_provision_flow" src="https://github.com/user-attachments/assets/fd926698-5776-4a41-9bc7-10f0bd4aa72b" />
+<img width="700"  alt="container_async_provision_flow" src="https://github.com/user-attachments/assets/fd926698-5776-4a41-9bc7-10f0bd4aa72b" />
 
 - 실제 클라우드(AWS EC2 등)는 즉시 pending 응답 후 백그라운드에서 처리하는 방식을 씀
 
